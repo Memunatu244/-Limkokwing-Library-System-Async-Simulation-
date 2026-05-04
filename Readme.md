@@ -28,5 +28,7 @@ Each function acts like an API endpoint:
 
 ## Author
 Student Name: [Memunatu Kamara]
+Class: BIT1202
+ID NO.: 905004624
 Module: PROG315 – Object-Oriented Programming 2
 Lecturer: Amandus Benjamin Coker
